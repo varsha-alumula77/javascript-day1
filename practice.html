@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #container{
+            display:flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color:transparent;
+        }
+        #images{
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+        }
+        button{
+            margin: 10px;
+            width: 100px;
+            height: 40px;
+            border-radius: 20px;
+            border: none;
+            color: white;
+        }
+        #laughbtn{
+            background-color: green;
+        }
+        #sadbtn{
+            background-color: yellow;
+        }
+        #angrybtn{
+            background-color: red;
+        }
+    </style>
+</head>
+<body>
+    <div id="container">
+       <img id="images" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeCMdgs3jyeO6K-HmunnilbKkrDh_OQg6EW3KPA1xdCA&s=10"/>
+        <div>
+            <button id="laughbtn" onclick="laughing()" >Laugh</button>
+            <button id="sadbtn" onclick="sad()">Sad</button>
+            <button id="angrybtn" onclick="angry()">Angry</button>  
+        </div>         
+    </div>  
+    <script>
+        function laughing(){
+            let a=document.getElementById("images")
+            a.src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExam9lb2drcnd5ejVmczdqZmpjazkweTAwdzBicTh3NWo3M2JmMm5pbSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/nP8zrCOp5plDf7DNjr/giphy.webp"
+        }
+
+        function sad(){
+            let a=document.getElementById("images")
+            a.src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExMjA4dnR0eGp2M2RiejdtaGhyYmF3cDhubms5bHhoZmplY2tleTY4OSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ykaNntbZ3hfsWotKmA/giphy.webp"
+        }
+        function angry(){
+            let a=document.getElementById("images")
+            a.src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExYjBiOXVwZWdiOXNnd2J0MHRpMTcwYThiZ2IwZ2h2OTk3cXM0ODk5NiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/eKS2TiHojIeHcDhSUQ/giphy.webp"}
+    </script>
+</body>
+</html>
